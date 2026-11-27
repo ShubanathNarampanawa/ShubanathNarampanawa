@@ -57,6 +57,7 @@ I enjoy exploring emerging technologies, solving real-world problems, and transf
 ## 🌟 Featured Development Areas
 
 - 🤖 **AI & Machine Learning:** Developing intelligent applications and machine learning solutions.
+- 🛑 **Web and app development:** Developing responsive web applications and cross-platform mobile apps with modern UI/UX.
 - 🔐 **AI Security:** Exploring AI-driven cybersecurity, LLM security, and adversarial machine learning.
 - 🧩 **AI Agent Systems:** Building secure identity, authentication, and access-control solutions for autonomous AI agents.
 - 🌐 **Backend Engineering:** Designing scalable APIs and secure backend architectures.
