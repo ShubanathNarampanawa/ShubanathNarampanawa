@@ -1,16 +1,4 @@
-# 👨‍💻 Shubanath Narampanawa
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=AI+Engineer+%7C+Software+Developer;Cybersecurity+Enthusiast;Building+Intelligent+%26+Secure+Systems" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI-Focused-00D9FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI%20%26%20Cybersecurity-Explorer-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Building-The%20Future-00C853?style=for-the-badge" />
-</p>
-
----
 
 ## 💻 `$ whoami`
 
