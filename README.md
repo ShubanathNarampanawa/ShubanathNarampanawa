@@ -61,24 +61,6 @@ class MyProjects:
 
 **[View All Projects ↗](https://github.com/ShubanathNarampanawa?tab=repositories)**
 
-## 🧠 Engineering Philosophy
-
-```python
-principles = {
-    "design": "Think before coding",
-    "development": "Build with purpose",
-    "security": "Security by design",
-    "learning": "Never stop learning",
-    "innovation": "Turn ideas into solutions"
-}
-```
-
-- Build solutions that solve real-world problems.
-- Write clean, maintainable, and scalable code.
-- Integrate security into every stage of development.
-- Continuously explore emerging technologies.
-- Focus on learning through practical projects.
-
 ---
 
 ## 🤝 Open to Collaboration
